@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom right, #ffe6f0, #fff7cc);
+  font-family: 'Patrick Hand', cursive;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  max-width: 700px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.snoopy {
+  width: 250px;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #ff4d88;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 2rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.heart {
+  font-size: 3rem;
+  margin-top: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+.flowers {
+  position: absolute;
+  top: -50px;
+  animation: fall linear infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
